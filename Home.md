@@ -8,6 +8,6 @@ There is a widget available to place on your homescreen.
 
 Possibility to add/remove up to 4 cities.
 
-![WeatherLight_home_screen](http://i.imgur.com/5xRKY5u.png?1)
+![WeatherLight_home_screen](http://i.imgur.com/LuhEttK.png?1)
 
 _This application was not created and is not to be used for commercial purposes._
